@@ -1,6 +1,6 @@
 # Hi there, I'm Amit Pal 👋 🇳🇵
 
-### Data Science | Machine Learning | AI (NLP/RAG) Enthusiast
+### AI Engineer | Applied AI, LLMs & Agentic Systems Enthusiast
 📍 Kathmandu, Nepal
 
 ---
