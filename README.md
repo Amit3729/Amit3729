@@ -59,9 +59,9 @@
 ---
 
 ## 📈 My GitHub Stats
-![Amit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Amit3729&show_icons=true&theme=radical)
+![Amit's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Amit3729&theme=radical)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amit3729&layout=compact&theme=radical)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Amit3729&theme=radical)
 
 ---
 
