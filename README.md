@@ -6,14 +6,41 @@
 ---
 
 ## 💫 About Me
-- 🔭 I’m currently working on **RAG systems** (Qdrant + Redis memory) and ML projects.
-- 🧠 I’m passionate about **Machine Learning, NLP, and Data Analysis**.
-- 📊 I work with **Python, SQL, Power BI**, and real-world ML pipelines.
-- 🌱 I’m improving my **English communication** and preparing for **ML/DS interviews**.
+- 🔭 I’m currently building **RAG systems** (Qdrant + Redis memory), like a bilingual farming assistant for Nepali farmers.
+- 🤖 I build **agentic LLM apps**: MCP tool servers, LangGraph multi-agent workflows, and intent routing with fine-tuned models.
+- 🛡️ I care about **trustworthy AI**: guardrails, evaluation, and shipping models with MLOps (MLflow, Evidently, Docker).
+- 🧠 I’m passionate about **Machine Learning, NLP, and Data Analysis**, with **Python, SQL and Power BI**.
+- 📚 Currently learning: **agent frameworks, LLM evaluation, and fine-tuning small language models**.
+
+---
+
+## 🛠️ Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🌾 [**Krishi Sahayogi (rag_system)**](https://github.com/Amit3729/rag_system) | Bilingual RAG assistant that answers farming questions in Nepali, Roman Nepali and English, with web fallback, chat-based bank KYC and voice input/output. | LangChain · Qdrant · Redis · Groq · FastAPI · Whisper |
+| 🧩 [**Agentic AI (MCP)**](https://github.com/Amit3729/Agentic_AI) | Multi-server assistant where an LLM orchestrator picks tools across independent MCP servers (weather, calendar and more). | MCP · Groq (Llama 3.3 70B) · Python |
+| 🗄️ [**Text-to-SQL Agents (GenAI)**](https://github.com/Amit3729/GenAI) | LangGraph state machine of planner, SQL generator and summariser agents that turns plain questions into safe PostgreSQL queries. | LangGraph · Groq · PostgreSQL |
+| 🛡️ [**Trustworthy AI**](https://github.com/Amit3729/Trustworthy_AI) | Input and output guardrails (PII, prompt injection, groundedness) for a clinic QA bot, measured on a 51-case labelled test suite. | Python · Pydantic · Pytest |
 
 ---
 
 ## 🚀 Tech Stack
+
+### 🤖 LLMs & Agents
+![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/langgraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/hugging%20face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Groq](https://img.shields.io/badge/groq-F55036?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/mcp-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+
+### 🔎 RAG / Backend
+![FastAPI](https://img.shields.io/badge/fastapi-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Qdrant](https://img.shields.io/badge/qdrant-FF4C00?style=for-the-badge&logo=qdrant&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/mongodb-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![Streamlit](https://img.shields.io/badge/streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 📊 AI & Data Science
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -23,13 +50,11 @@
 ![SQL](https://img.shields.io/badge/sql-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power%20BI](https://img.shields.io/badge/power%20bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🤖 NLP / RAG / Backend
-![FastAPI](https://img.shields.io/badge/fastapi-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Qdrant](https://img.shields.io/badge/qdrant-FF4C00?style=for-the-badge&logo=qdrant&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+### ⚙️ MLOps & Tools
+![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/mlflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shieldsields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
